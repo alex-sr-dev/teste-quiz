@@ -1,4 +1,5 @@
 [
   { "id": "pmrc", "materia": "PMRC", "tempo_minutos": 60 },
-  { "id": "impo", "materia": "IMPO", "tempo_minutos": 60 }
+  { "id": "impova", "materia": "IMPOVA", "tempo_minutos": 60 },
+  { "id": "impoall", "materia": "IMPOALL", "tempo_minutos": 60 }
 ]
