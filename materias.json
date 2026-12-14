@@ -1,4 +1,4 @@
 [
-  { "id": "ac", "materia": "AC", "tempo_minutos": 60 },
-  { "id": "acme", "materia": "AC Multiplaescolha", "tempo_minutos": 60 }
+  { "id": "pmrc", "materia": "PMRC", "tempo_minutos": 60 },
+  { "id": "impo", "materia": "IMPO", "tempo_minutos": 60 }
 ]
